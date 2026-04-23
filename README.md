@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**alinaaimanpatel1975/alinaaimanpatel1975** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hey, I'm Alina 👋
 
-Here are some ideas to get you started:
+🎓 Student  
+💻 Learning and building with code  
+🌱 Focused on growing through consistent projects  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+I'm a student currently exploring programming and software development.  
+I enjoy turning ideas into simple, functional projects while strengthening my problem-solving skills.
+
+---
+
+## 🛠️ Tech Stack
+- Languages: Python, C, C++, Java, HTML  
+- Tools: Git, GitHub  
+- Currently learning: Writing clean code & core programming concepts  
+
+---
+
+## 📂 What I Work On
+- Beginner-friendly projects to build strong fundamentals  
+- Small applications that focus on logic and structure  
+- Continuous practice through coding exercises  
+
+---
+
+## 📬 Contact
+- Email: alinaaimanpatel@gmail.com  
+- LinkedIn: (add once you create it)
+
+---
+
+## ✨ Note
+Still learning. Still building. Getting better with every commit.
